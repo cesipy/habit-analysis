@@ -1,0 +1,6 @@
+pandas
+matplotlib
+calmap
+setuptools
+numpy
+seaborn
